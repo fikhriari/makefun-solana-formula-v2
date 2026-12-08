@@ -20,8 +20,8 @@ SOL SUNRISE 06:00Z
         Coinalyze=funding+OI, Santiment=social.
 2 GATE  >1.5% gap=stale: retry3/5s halt. Long: px>EMA200d & OI+8%/24h & fund0.01-0.06%/8h;
         riskoff netflow-$50M or TVL-5%/24h; miss=flat.
-3 BRIEF gpt-class LLM: 5-line note+links 06:20Z; score trend30 flow25 fund20 snt15 brd10=long/short/flat.
-4 ALERT max3/day: flip dScore>=20->TG now, Slack 09:00; dedup hash(cluster,hour), 24h mute unless 2x.
+3 BRIEF gpt-6 LLM: 5-line note+links 06:20Z; score trend30 flow25 fund20 snt15 brd10=long/short/flat.
+4 ALERT max3/day: score flip>=20->TG now, Slack 09:00 digest; dedup hash(cluster,hour), 24h mute unless 2x.
 5 FAIL  Helius 5rps, 12k cr/day, cache60s, PG snapshot; missing=last-good; 2 dead cycles=page.
 ```
 
