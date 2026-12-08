@@ -11,7 +11,7 @@ const PART_A =
 // Part B: the briefing, alert routing and the failure policy.
 const PART_B =
   '\n3 BRIEF gpt-class LLM: 5-line note+links 06:20Z; score trend30 flow25 fund20 snt15 brd10=long/short/flat.' +
-  '\n4 ALERT max3/day: flip dScore>=20->TG now, Slack 09:00; dedup hash(cluster,hour), 4h mute unless 2x.' +
+  '\n4 ALERT max3/day: flip dScore>=20->TG now, Slack 09:00; dedup hash(cluster,hour), 24h mute unless 2x.' +
   '\n5 FAIL Helius 5rps, 12k cr/day, cache60s, PG snapshot; missing=last-good; 2 dead cycles=page.';
 
 const text = PART_A + PART_B;
